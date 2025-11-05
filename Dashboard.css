@@ -1,0 +1,33 @@
+.dashboard-container {
+  position: absolute;
+  top: 30px;
+  right: 150px;
+  color:aqua;
+  direction: rtl;
+}
+
+.buttons-container {
+  display: flex;
+  justify-content: flex-end; /* מיישר לימין */
+  align-items: flex-start; /* לוודא שהם למעלה */
+  position: absolute; /* מאפשר שליטה מדויקת במיקום */
+  top: 16rem; /* כמה רחוק מלמעלה */
+  right: 160px; /* כמה רחוק מהצד הימני */
+  gap: 20px; /* רווחים בין הכפתורים */
+  direction: rtl;
+}
+
+.buttons-container button {
+  background-color: #1976d2; /* כחול נעים */
+  color: white;
+  border: none;
+  font-size: 18px; /* טקסט גדול יותר */
+  padding: 2rem 24px; /* כפתור גדול ורחב יותר */
+  border-radius: 2rem; /* פינות מעוגלות */
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.buttons-container button:hover {
+  background-color: #0d47a1; /* צבע כהה יותר במעבר עכבר */
+}
